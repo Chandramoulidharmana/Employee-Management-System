@@ -1,0 +1,26 @@
+
+<div class="p-8 bg-gray-50 min-h-screen">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+   
+    <mat-card class="p-6 rounded-xl shadow-lg bg-gradient-to-r from-green-200 to-green-400 hover:scale-105 transform transition duration-300">
+      <h1 class="text-xl font-semibold mb-4 text-gray-800">Apply Leaves</h1>
+      <button mat-flat-button 
+              class="w-6/12 py-2 px-4 rounded-full shadow-md apply-leave-btn"
+              (click)="applyLeave()">
+        Apply Leave
+      </button>
+    </mat-card>
+
+    
+    <mat-card class="p-6 rounded-xl shadow-lg bg-gradient-to-r from-purple-200 to-purple-400 hover:scale-105 transform transition duration-300">
+      <h1 class="text-xl font-semibold mb-4 text-gray-800">Mark Your Attendance</h1>
+      <button mat-flat-button 
+              class="w-8/12 py-2 px-4 rounded-full shadow-md mark-attendance-btn"
+              (click)="markAttendance()">
+        Mark Present Today
+      </button>
+    </mat-card>
+
+  </div>
+</div>

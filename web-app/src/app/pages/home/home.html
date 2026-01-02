@@ -1,0 +1,66 @@
+
+<div class="p-8 bg-gray-50 min-h-screen">
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+   
+    <mat-card
+      class="p-6 rounded-xl shadow-lg bg-gradient-to-r from-green-200 to-green-400 hover:scale-105 transform transition duration-300"
+    >
+      <h1 class="text-xl font-semibold mb-2 text-gray-800">
+        Total Salary for this month
+      </h1>
+      <h2 class="text-3xl font-bold text-green-700">{{ salaryForMonth }}</h2>
+    </mat-card>
+
+    
+    <mat-card
+      class="p-6 rounded-xl shadow-lg bg-gradient-to-r from-purple-200 to-purple-400 hover:scale-105 transform transition duration-300"
+    >
+      <h1 class="text-xl font-semibold mb-2 text-gray-800">
+        Total Employee Count
+      </h1>
+      <h2 class="text-3xl font-bold text-purple-700">{{ employeeCount }}</h2>
+    </mat-card>
+
+   
+    <mat-card
+      class="p-6 rounded-xl shadow-lg bg-gradient-to-r from-red-200 to-red-400 hover:scale-105 transform transition duration-300"
+    >
+      <h1 class="text-xl font-semibold mb-2 text-gray-800">
+        Total Department Count
+      </h1>
+      <h2 class="text-3xl font-bold text-red-700">{{ departmentCount }}</h2>
+    </mat-card>
+  </div>
+    <div class="mt-8">
+    
+    <mat-card class="p-4">
+      <h1 class="text-xl font-semibold">Employee On Leave Today</h1>
+      @if(leaveData){
+      <app-table 
+      [pagedData]="leaveData"
+       [displayedColumns]="leaveCols"
+       [showPage]="false"
+       >
+      </app-table>
+      }
+    </mat-card>
+  </div>
+  <div class="mt-8">
+    
+    <mat-card class="p-4">
+      <h1 class="text-xl font-semibold">Department Wise Employee Data</h1>
+      @if(departmentData){
+      <canvas
+        baseChart
+        [data]="barChartData"
+        [options]="barChartOptions"
+        [plugins]="barChartPlugins"
+        [legend]="barChartLegend"
+        [type]="'bar'"
+      >
+      </canvas>
+      }
+    </mat-card>
+  </div>
+
+</div>

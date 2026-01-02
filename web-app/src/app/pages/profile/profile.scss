@@ -1,0 +1,63 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f4f8;
+}
+
+
+
+
+.login-card {
+  width: 400px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+
+mat-form-field {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 0 15px;
+}
+
+
+mat-form-field .mat-form-field-appearance-outline,
+mat-form-field .mat-form-field-outline,
+mat-form-field .mat-form-field-outline-thick,
+mat-form-field .mat-form-field-subscript-wrapper,
+mat-form-field .mat-form-field-underline {
+  display: none !important;
+}
+
+
+mat-form-field input.mat-input-element {
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+}
+
+
+mat-form-field.mat-focused {
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+
+
+button{
+    border-radius: 9px;
+    padding: 12px;
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+}

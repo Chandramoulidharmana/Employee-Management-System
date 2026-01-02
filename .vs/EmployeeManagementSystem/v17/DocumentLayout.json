@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\.Net Core Projects\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\data\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\data\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\data\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\data\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\data\\dataseedhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\data\\dataseedhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\models\\departmentdatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\departmentdatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\models\\searchoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\searchoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\entity\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\entity\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\models\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\entity\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\entity\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\entity\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\entity\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\models\\leavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\leavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\service\\userhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\service\\userhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\migrations\\20251021172223_attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\migrations\\20251021172223_attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|m:\\.net core projects\\employeemanagementsystem\\employeemanagementsystem\\migrations\\20251022044424_salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A96F71-44F6-48E3-9A3D-7DE9FB99FE12}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\migrations\\20251022044424_salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataSeedHelper.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\DataSeedHelper.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Data\\DataSeedHelper.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\DataSeedHelper.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Data\\DataSeedHelper.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T10:59:50.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\appsettings.json",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T17:39:26.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Department.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entity\\Department.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Department.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Entity\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:38:06.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentDataDto.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\DepartmentDataDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\DepartmentDataDto.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\DepartmentDataDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\DepartmentDataDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:02:38.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\DashboardController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwD4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:37:26.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProfileDto.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\ProfileDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\ProfileDto.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\ProfileDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\ProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:26:12.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251022044424_Salary.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20251022044424_Salary.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Migrations\\20251022044424_Salary.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20251022044424_Salary.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Migrations\\20251022044424_Salary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:44:24.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entity\\Employee.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Entity\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:42:40.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwFIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:32:04.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\AttendanceController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:23:20.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251021172223_Attendance.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20251021172223_Attendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Migrations\\20251021172223_Attendance.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Migrations\\20251021172223_Attendance.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Migrations\\20251021172223_Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:22:23.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Attendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entity\\Attendance.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Attendance.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Entity\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:16:48.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserHelper.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Service\\UserHelper.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Service\\UserHelper.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Service\\UserHelper.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Service\\UserHelper.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwCAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:08:10.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LeaveDto.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\LeaveDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\LeaveDto.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\LeaveDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\LeaveDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:05:50.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LeaveController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\LeaveController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\LeaveController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\LeaveController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\LeaveController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:02:24.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:55:56.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Leave.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Leave.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entity\\Leave.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\Leave.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Entity\\Leave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:46:39.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchOption.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\SearchOption.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\SearchOption.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\SearchOption.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\SearchOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:43:09.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\Repository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Data\\Repository.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\Repository.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Data\\Repository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T10:18:42.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\IRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Data\\IRepository.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Data\\IRepository.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Data\\IRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T10:18:31.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Program.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwCAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:19:52.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entity\\User.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entity\\User.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Entity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:57:32.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T17:26:39.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "M:\\.Net Core Projects\\EmployeeManagementSystem\\EmployeeManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAQwHEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T17:11:09.301Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

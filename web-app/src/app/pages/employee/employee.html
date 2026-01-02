@@ -1,0 +1,23 @@
+<div class="p-8">
+  <div class="flex justify-between mb-2 items-center">
+    <h1 class="text-xl font-semibold">Employee List</h1>
+    <form class="example-form">
+  <mat-form-field class="4/12">
+    <mat-label>Search</mat-label>
+    <input type="text" matInput [formControl]="searchControl"/>
+   
+  </mat-form-field>
+</form>
+
+    <button mat-flat-button class="bg-green-500!" (click)="add()">Add</button>
+  </div>
+  <app-table
+    [pagedData]="pagedEmployeeData"
+    [pageIndex]="filter.pageIndex"
+    [pageSize]="filter.pageSize"
+    [displayedColumns]="showCols"
+    (rowClick)="onRowClick($event)"
+    (onPageChange)="pageChange($event)"
+  ></app-table>
+  
+</div>

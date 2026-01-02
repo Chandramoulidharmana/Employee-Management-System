@@ -1,0 +1,200 @@
+
+
+button{
+    border-radius: 9px;
+    padding: 5px 10px;
+}
+
+body {
+  background: linear-gradient(to bottom right, #f8fafc, #e0f2fe, #dbeafe) !important;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+mat-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+mat-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.pretty-field .mat-mdc-text-field-wrapper {
+  background-color: #f9fafb !important;
+  border: 2px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  padding: 4px 10px;
+  transition: all 0.25s ease;
+}
+
+.pretty-field .mat-mdc-text-field-wrapper:hover {
+  border-color: #60a5fa !important;
+}
+
+.pretty-field .mat-mdc-text-field-wrapper.mdc-text-field--focused {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.pretty-field .mat-mdc-floating-label {
+  color: #555 !important;
+}
+
+
+.dropdown-panel,
+.mat-datepicker-content {
+  z-index: 3000 !important;
+  background: #ffffff !important;
+  color: #000 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+.mat-calendar {
+  z-index: 3001 !important;
+  background-color: #fff !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mat-calendar-body-cell-content {
+  color: #111 !important;
+}
+
+.mat-calendar-table-header {
+  color: #444 !important;
+}
+
+
+.mat-select-panel {
+  z-index: 3002 !important;
+}
+
+
+mat-radio-button {
+  margin-right: 16px;
+  font-size: 14px;
+}
+
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.mat-datepicker-content,
+.mat-calendar,
+.mat-select-panel,
+.mat-autocomplete-panel {
+  z-index: 3000 !important;
+  position: absolute !important;
+  background-color: #ffffff !important;
+  color: #000 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+
+.cdk-overlay-container {
+  z-index: 3000 !important;
+  position: absolute !important;
+}
+
+
+.mat-calendar-body-cell-content {
+  color: #1f2937 !important; 
+}
+.mat-calendar-table-header {
+  color: #4b5563 !important; 
+}
+
+
+.mat-select-panel {
+  z-index: 3001 !important;
+}
+
+
+.mat-form-field {
+  position: relative !important;
+  z-index: 1;
+}
+
+.cdk-overlay-container,
+.mat-datepicker-content,
+.mat-select-panel,
+.mat-calendar {
+  z-index: 3000 !important;
+  position: absolute !important;
+  background-color: #ffffff !important;
+  color: #1f2937 !important; 
+  border-radius: 10px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+.mat-calendar-body-cell-content {
+  color: #1f2937 !important; 
+  font-weight: 500;
+}
+
+.mat-calendar-table-header {
+  color: #4b5563 !important;
+}
+
+
+.mat-select-panel {
+  z-index: 3001 !important;
+  background: #fff !important;
+  border-radius: 10px;
+}
+
+
+.pretty-field .mat-mdc-floating-label {
+  color: #4b5563 !important; 
+}
+
+
+.pretty-field .mat-mdc-text-field-wrapper {
+  background-color: #f9fafb !important;
+  border: 2px solid #e5e7eb !important;
+  border-radius: 10px !important;
+}
+
+.pretty-field .mat-mdc-text-field-wrapper:hover {
+  border-color: #93c5fd !important;
+}
+
+.pretty-field .mat-mdc-text-field-wrapper.mdc-text-field--focused {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.min-h-screen {
+  min-height: 100vh !important;
+  height: auto !important;
+  overflow-y: auto !important;
+  display: block !important; 
+}
+
+
+mat-card {
+  max-height: 95vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+
+mat-card::-webkit-scrollbar {
+  width: 6px;
+}
+mat-card::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 12px;
+}
+mat-card::-webkit-scrollbar-track {
+  background: transparent;
+}

@@ -1,0 +1,39 @@
+<div class="p-8">
+    <h1 class="text-xl font-semibold">Apply Your Leave</h1>
+          <form [formGroup]="leaveForm" (ngSubmit)="onSubmit()" class="space-y-5">
+        
+        <mat-form-field appearance="fill" class="w-full pretty-field">
+            <mat-label>Leave Type</mat-label>
+            <mat-select formControlName="type" panelClass="dropdown-panel">
+              <mat-option [value]="1">Sick Leave</mat-option>
+              <mat-option [value]="2">Casual Leave</mat-option>
+              <mat-option [value]="3">Earned Leave</mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field appearance="fill" class="w-full pretty-field">
+            <mat-label>Reason</mat-label>
+            <input matInput formControlName="reason" />
+          </mat-form-field>
+        <div class="grid grid-cols-2 gap-4">
+          <mat-form-field appearance="fill" class="w-full pretty-field">
+            <mat-label>Leave Date</mat-label>
+            <input matInput [matDatepicker]="picker1" formControlName="leaveDate">
+             <mat-hint>MM/DD/YYYY</mat-hint>
+            <mat-datepicker-toggle matSuffix [for]="picker1"></mat-datepicker-toggle>
+            <mat-datepicker #picker1></mat-datepicker>
+          </mat-form-field>
+          </div>
+    
+
+        <!-- Submit Button -->
+        <div class="flex justify-center pt-4">
+          <button
+            mat-raised-button
+            type="submit"
+            class="bg-green-500! px-9 py-2 rounded-lg text-white!"
+            >Apply
+          </button>
+        </div>
+        </form>
+</div>
